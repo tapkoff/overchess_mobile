@@ -1,0 +1,32 @@
+name: Баг или улучшение
+description: Сообщите об баге или предложите улучшение порта.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Вы можете открывать обращения на русском или украинском. Сначала проверьте, нет ли похожего обращения.
+
+  - type: dropdown
+    id: issue-label
+    attributes:
+      label: Метка issue
+      description: Выберите метку, которая подходит вашему issue.
+      options:
+        - Баг
+        - Улучшение
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Опишите баг или улучшение
+      description: Если это баг, перечислите шаги для его воспроизведения и опишите, чего вы ожидали и что произошло на самом деле.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Скриншоты, видео или логи
+      description: Приложите материалы, которые помогут понять или воспроизвести баг.
