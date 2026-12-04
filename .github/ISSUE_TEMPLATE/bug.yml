@@ -1,0 +1,22 @@
+name: Баг
+description: Сообщите об баге порта.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Проверьте, нет ли похожего обращения.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Опишите баг
+      description: Перечислите шаги для воспроизведения, опишите ожидаемый и фактический результат.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Скриншоты, видео или логи
+      description: Приложите материалы, которые помогут понять или воспроизвести проблему.
