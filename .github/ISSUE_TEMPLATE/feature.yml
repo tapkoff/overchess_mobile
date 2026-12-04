@@ -1,0 +1,16 @@
+name: Улучшение
+description: Предложите новую функцию или улучшение порта.
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Проверьте, нет ли похожего обращения.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Опишите улучшение
+      description: Опишите суть идеи.
+    validations:
+      required: true
